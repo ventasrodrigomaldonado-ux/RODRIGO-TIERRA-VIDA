@@ -226,6 +226,80 @@ footer{
 	padding:55px 20px;
 }
 
+footer a{
+	color:#d8e8dc;
+	text-decoration:none;
+}
+
+footer a:hover{
+	text-decoration:underline;
+}
+
+.faq-list{
+	max-width:1050px;
+	margin:35px auto 0;
+}
+
+.faq-item{
+	background:#fff;
+	border:1px solid rgba(15,77,42,.18);
+	border-radius:14px;
+	margin:14px 0;
+	box-shadow:0 8px 22px rgba(0,0,0,.07);
+	overflow:hidden;
+}
+
+.faq-item summary{
+	list-style:none;
+	cursor:pointer;
+	padding:21px 65px 21px 25px;
+	font-weight:700;
+	font-size:19px;
+	color:#0f4d2a;
+	position:relative;
+}
+
+.faq-item summary::-webkit-details-marker{
+	display:none;
+}
+
+.faq-item summary::after{
+	content:"+";
+	position:absolute;
+	right:25px;
+	top:50%;
+	transform:translateY(-50%);
+	font-size:30px;
+	font-weight:400;
+	line-height:1;
+	color:#0f4d2a;
+}
+
+.faq-item[open] summary::after{
+	content:"−";
+}
+
+.faq-answer{
+	padding:0 25px 23px;
+	color:#294b35;
+}
+
+.faq-answer a{
+	color:#0f6b38;
+	font-weight:700;
+}
+
+.faq-answer p:first-child{
+	margin-top:0;
+}
+
+.contact-links{
+	display:flex;
+	justify-content:center;
+	flex-wrap:wrap;
+	gap:10px;
+}
+
 @media(max-width:768px){
 	h1{font-size:44px;}
 	h2{font-size:30px;}
@@ -292,15 +366,11 @@ Casas, departamentos y lotes residenciales en preventa dentro de un desarrollo i
 	<div class="price">Departamentos desde $1,350,000 MXN</div>
 </div>
 
-<a class="btn" href="https://wa.me/523113392436?text=Hola,%20quiero%20información%20de%20Terra%20Vida" target="_blank">Solicitar Información</a>
+<a class="btn" href="https://wa.me/523113392436?text=Hola,%20quiero%20información%20de%20Valle%20Magno%20Residencial" target="_blank">Solicitar Información</a>
 
 <a href="#cotos" class="btn secondary">Explorar Cotos</a>
 
-<a href="docs/estudio-zona.pdf"
-class="btn secondary"
-target="_blank">
-📈 Estudio de Zona
-</a>
+<a href="#informacion" class="btn secondary">Conoce más</a>
 
 <a href="docs/brochure.pdf" class="btn secondary" target="_blank">📄 Brochure</a>
 </div>
@@ -464,6 +534,84 @@ Este entorno ofrece una oportunidad para quienes buscan vivienda, inversión pat
 </div>
 </section>
 
+<section id="informacion" class="section section-verde">
+<h2>Conoce Valle Magno Residencial</h2>
+
+<div class="faq-list">
+
+<details class="faq-item">
+<summary>¿Dónde está Valle Magno Residencial?</summary>
+<div class="faq-answer">
+<p>En Tepic, Nayarit, sobre Camino al Armadillo, a minutos de colegios privados, comercios y servicios de salud. Para verlo en el mapa y saber cómo llegar, <a href="https://maps.google.com/?cid=3030413614517940340" target="_blank" rel="noopener">ábrelo en Google Maps</a>.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>¿Qué opciones de vivienda hay?</summary>
+<div class="faq-answer">
+<p>Conoce los prototipos Antara, Argento, Dorato, Privato y Argento Plus, y los lotes habitacionales. La disponibilidad cambia: pregúntanos por WhatsApp o en la oficina de ventas qué hay hoy.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>¿Puedo comprar con mi crédito INFONAVIT o FOVISSSTE?</summary>
+<div class="faq-answer">
+<p>Sí. Te asesoramos sin costo, de la precalificación a la escritura, con INFONAVIT (Cofinavit e Infonavit Total), FOVISSSTE (tradicional, Crea Más, Alianza Familiar, segundo crédito o combinado con INFONAVIT), crédito bancario y otros esquemas. Para casas, el crédito INFONAVIT tradicional por sí solo no aplica; te orientamos con la opción que más te convenga. <a href="https://www.tierravida.com.mx/creditos.html" target="_blank" rel="noopener">Conoce el proceso y los documentos</a>.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>¿Qué incluye vivir en un coto privado?</summary>
+<div class="faq-answer">
+<p>Valle Magno Residencial es un condominio maestro formado por varios subcondominios: los cotos. Tiene una caseta de ingreso general y cada coto, además, su propia caseta de acceso y sus áreas comunes. Las amenidades varían por coto; el Coto A San Marino, por ejemplo, tiene Casa Club con alberca, juegos infantiles, asadores y multicancha. Al entregarse, las áreas comunes de cada coto pasan a su condominio, que las administra con su reglamento interno. Pregúntanos por las del coto que te interese.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>¿Por qué invertir en Valle Magno?</summary>
+<div class="faq-answer">
+<p>Valle Magno reúne distintas alternativas inmobiliarias en una misma zona de Tepic: casas, departamentos y lotes habitacionales. Su ubicación en El Armadillo, la organización por cotos y la variedad de prototipos permiten evaluar opciones según tu presupuesto y objetivo patrimonial. Antes de decidir, revisa la ubicación, el tipo de inmueble, la disponibilidad y las condiciones vigentes de compra con nuestro equipo.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>Estudio de zona</summary>
+<div class="faq-answer">
+<p>Consulta el estudio de zona para conocer el entorno y los factores de ubicación de Valle Magno Residencial.</p>
+<p><a href="docs/estudio-zona.pdf" target="_blank" rel="noopener">Abrir estudio de zona (PDF)</a></p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>¿Cómo agendo una visita?</summary>
+<div class="faq-answer">
+<p>Escríbenos por WhatsApp o llámanos a cualquiera de nuestros teléfonos de contacto: <a href="tel:+523113392436">311 339 2436</a> y <a href="tel:+523221340289">322 134 0289</a>. Te atendemos de lunes a sábado de 9:00 a 19:00 h, y los domingos con cita, en la oficina de ventas de Valle Magno: Palomas Km. 1, Camino viejo a Pantanal, El Armadillo, Tepic.</p>
+<div class="contact-links">
+<a class="btn" href="https://wa.me/523113392436?text=Hola%2C%20quiero%20agendar%20una%20visita%20a%20Valle%20Magno%20Residencial" target="_blank" rel="noopener">WhatsApp 311 339 2436</a>
+<a class="btn" href="https://wa.me/523221340289?text=Hola%2C%20quiero%20agendar%20una%20visita%20a%20Valle%20Magno%20Residencial" target="_blank" rel="noopener">WhatsApp 322 134 0289</a>
+</div>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>¿Quién respalda el desarrollo?</summary>
+<div class="faq-answer">
+<p><strong>Tierra-Vida Desarrollos Inmobiliarios, S.A. de C.V.</strong>, empresa mexicana constituida en 2007 y dedicada a la construcción de vivienda. Está inscrita como oferente de vivienda en el Registro Único de Vivienda (RUV) desde 2012, suma más de 850 viviendas escrituradas y administra y comunica Valle Magno como uno de sus desarrollos.</p>
+</div>
+</details>
+
+</div>
+
+<div class="card" style="text-align:center;margin-top:35px;">
+<h3>Ven a conocer Valle Magno.</h3>
+<p>Te atendemos de lunes a sábado de 9:00 a 19:00 h, y los domingos con cita. Escríbenos y agenda tu visita a la oficina de ventas.</p>
+<div class="contact-links">
+<a class="btn" href="https://wa.me/523113392436?text=Hola%2C%20quiero%20agendar%20una%20visita%20a%20Valle%20Magno%20Residencial" target="_blank" rel="noopener">Agendar por WhatsApp · 311 339 2436</a>
+<a class="btn" href="https://wa.me/523221340289?text=Hola%2C%20quiero%20agendar%20una%20visita%20a%20Valle%20Magno%20Residencial" target="_blank" rel="noopener">Agendar por WhatsApp · 322 134 0289</a>
+</div>
+</div>
+</section>
+
 <section class="section">
 <h2>Galería</h2>
 
@@ -494,11 +642,11 @@ Agendar por WhatsApp
 <footer>
 <strong>Torrez & Maldonado Real Estate Solutions</strong><br>
 Rodrigo Maldonado<br>
-ventas.rodrigomaldonado@gmail.com<br>
-+52 322 134 0289 | +52 311 339 2436
+<a href="mailto:ventas.rodrigomaldonaado@gmail.com">ventas.rodrigomaldonaado@gmail.com</a><br>
+<a href="tel:+523113392436">+52 311 339 2436</a> | <a href="tel:+523221340289">+52 322 134 0289</a>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/523113392436?text=Hola,%20quiero%20información%20de%20Terra%20Vida" target="_blank">
+<a class="whatsapp" href="https://wa.me/523113392436?text=Hola,%20quiero%20información%20de%20Valle%20Magno%20Residencial" target="_blank">
 WhatsApp
 </a>
 
